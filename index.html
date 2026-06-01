@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmic UI Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Cosmic UI Lab home">
+        <span class="logo">C</span>
+        <span>
+          <strong>Cosmic UI Lab</strong>
+          <small>3D theme system</small>
+        </span>
+      </a>
+      <nav class="nav-actions" aria-label="Page sections">
+        <a href="#themes">Themes</a>
+        <a href="#engine">Engine</a>
+        <button id="langToggle" class="lang-toggle" type="button">Hindi</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero depth-section" data-scene="hero">
+        <div class="hero-copy">
+          <p class="eyebrow" data-en="Immersive button-tag experience" data-hi="Immersive button-tag anubhav">Immersive button-tag experience</p>
+          <h1 data-en="Build a Rare Cosmic Interface" data-hi="Ek rare cosmic interface banao">Build a Rare Cosmic Interface</h1>
+          <p data-en="Every tag is now a button, every theme has its own 3D animated section, and the layout reacts like a futuristic control room." data-hi="Har tag ab button hai, har theme ka apna 3D animated section hai, aur layout futuristic control room jaisa react karta hai.">Every tag is now a button, every theme has its own 3D animated section, and the layout reacts like a futuristic control room.</p>
+          <div class="hero-actions">
+            <a href="#themes" class="btn primary">Explore Themes</a>
+            <a href="#engine" class="btn outline">View Engine</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="scene-rig">
+            <span class="planet-shell"></span>
+            <span class="portal-ring ring-one"></span>
+            <span class="portal-ring ring-two"></span>
+            <span class="scan-line"></span>
+            <span class="spark spark-a"></span>
+            <span class="spark spark-b"></span>
+            <span class="spark spark-c"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="themes" class="section depth-section" data-scene="themes">
+        <div class="section-header">
+          <p class="eyebrow" data-en="Button tags" data-hi="Button tags">Button tags</p>
+          <h2 data-en="Select a Visual Power" data-hi="Visual power select karo">Select a Visual Power</h2>
+          <p data-en="Tap a tag to focus the cards. Each theme carries custom depth, motion, and formatting that matches its concept." data-hi="Tag par tap karo aur cards focus honge. Har theme me uske concept ke hisaab se depth, motion aur formatting hai.">Tap a tag to focus the cards. Each theme carries custom depth, motion, and formatting that matches its concept.</p>
+        </div>
+
+        <div class="tag-bar" role="toolbar" aria-label="Theme filters">
+          <button class="tag-button active" type="button" data-filter="all">All</button>
+          <button class="tag-button" type="button" data-filter="fire">Fire</button>
+          <button class="tag-button" type="button" data-filter="space">Space</button>
+          <button class="tag-button" type="button" data-filter="ai">AI</button>
+          <button class="tag-button" type="button" data-filter="energy">Energy</button>
+          <button class="tag-button" type="button" data-filter="dark">Dark</button>
+        </div>
+
+        <div class="theme-grid">
+          <article class="theme-card fire-portal" data-tags="fire energy">
+            <div class="card-scene portal-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">Fire</p>
+            <h3>Fire Portal</h3>
+            <p>Luminous gateway with flame-depth, orange pulses, and heat glass formatting.</p>
+          </article>
+
+          <article class="theme-card galaxy-universe" data-tags="space energy">
+            <div class="card-scene galaxy-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">Space</p>
+            <h3>Galaxy Universe</h3>
+            <p>Layered starfield, rotating nebula core, and cool blue violet focus states.</p>
+          </article>
+
+          <article class="theme-card ghost-world" data-tags="dark space">
+            <div class="card-scene ghost-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">Dark</p>
+            <h3>Floating Ghost World</h3>
+            <p>Soft translucent motion, floating forms, and misted glass edges.</p>
+          </article>
+
+          <article class="theme-card cyberpunk-ai" data-tags="ai energy">
+            <div class="card-scene ai-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">AI</p>
+            <h3>Cyberpunk AI UI</h3>
+            <p>Neon grid logic, live signal bars, and sharp dashboard-grade spacing.</p>
+          </article>
+
+          <article class="theme-card earth-3d" data-tags="space">
+            <div class="card-scene earth-scene" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">3D</p>
+            <h3>3D Earth</h3>
+            <p>Rotating globe feel with orbit bands, climate-blue highlights, and clean density.</p>
+          </article>
+
+          <article class="theme-card energy-ball" data-tags="energy ai">
+            <div class="card-scene energy-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">Energy</p>
+            <h3>Electric Energy Ball</h3>
+            <p>Charged core, arc rings, and high-contrast action formatting.</p>
+          </article>
+
+          <article class="theme-card black-hole" data-tags="dark space">
+            <div class="card-scene hole-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">Dark</p>
+            <h3>Black Hole</h3>
+            <p>Rotating gravity rings, deep center shadow, and cinematic compression.</p>
+          </article>
+
+          <article class="theme-card ironman-hud" data-tags="ai fire">
+            <div class="card-scene hud-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">AI</p>
+            <h3>Iron HUD</h3>
+            <p>Target locks, tactical panels, copper highlights, and compact readouts.</p>
+          </article>
+
+          <article class="theme-card fire-skull" data-tags="fire dark">
+            <div class="card-scene skull-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">Fire</p>
+            <h3>Fire Skull Animation</h3>
+            <p>Bold dark hero card with ember eyes, pressure glow, and dramatic motion.</p>
+          </article>
+
+          <article class="theme-card space-landing" data-tags="space ai">
+            <div class="card-scene rocket-3d" aria-hidden="true"><span></span><span></span><span></span></div>
+            <p class="theme-tag">Launch</p>
+            <h3>Space Landing Page</h3>
+            <p>Launch trails, orbit signals, and product-ready CTA composition.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="engine" class="section depth-section engine-section" data-scene="engine">
+        <div class="section-header">
+          <p class="eyebrow" data-en="Motion engine" data-hi="Motion engine">Motion engine</p>
+          <h2 data-en="Formatting That Follows the Theme" data-hi="Formatting theme ke hisaab se chale">Formatting That Follows the Theme</h2>
+          <p data-en="The system uses button tags, focus states, card tilt, and pure CSS 3D animation so it stays fast and easy to edit." data-hi="System button tags, focus states, card tilt aur pure CSS 3D animation use karta hai, isliye fast aur edit karna easy hai.">The system uses button tags, focus states, card tilt, and pure CSS 3D animation so it stays fast and easy to edit.</p>
+        </div>
+
+        <div class="engine-grid">
+          <article>
+            <span class="metric">01</span>
+            <h3>Tag Buttons</h3>
+            <p>Theme tags behave like filter buttons with active formatting.</p>
+          </article>
+          <article>
+            <span class="metric">02</span>
+            <h3>3D Sections</h3>
+            <p>Every visual card has a matching 3D animated scene.</p>
+          </article>
+          <article>
+            <span class="metric">03</span>
+            <h3>Unique Feel</h3>
+            <p>No templates, no stock layout, just a custom interactive concept.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
